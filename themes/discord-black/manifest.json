@@ -1,0 +1,12 @@
+{
+  "id": "discord-black",
+  "name": "Discord Black",
+  "version": "1.0.0",
+  "author": "ilyeshdz",
+  "description": "Discord's black interface with familiar server, channel and chat styling.",
+  "license": "LicenseRef-Personal-Use-Only",
+  "mode": "dark",
+  "api": 1,
+  "css": "theme.css",
+  "tags": ["discord", "black", "dark", "chat"]
+}

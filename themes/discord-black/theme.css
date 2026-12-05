@@ -1,0 +1,154 @@
+/*
+ * Discord Black theme — Personal Use License
+ * Copyright 2026 ilyeshdz
+ *
+ * You may download, install and use Discord Black for personal,
+ * non-commercial use. Redistribution, republication, sublicensing and
+ * commercial use require prior written permission from the copyright holder.
+ *
+ * Discord is a trademark of Discord Inc. This theme is an independent visual
+ * adaptation and is not affiliated with or endorsed by Discord Inc.
+ */
+
+:root[data-yapmod-theme="discord-black"] {
+  color-scheme: dark;
+  --ym-bg-rail: #000;
+  --ym-bg-side: #000;
+  --ym-bg-main: #000;
+  --ym-bg-solid: #0c0d0f;
+  --ym-bg-elev: #111214;
+  --ym-bg-float: #111214;
+  --ym-bg-hover: #17181b;
+  --ym-bg-active: #252529;
+  --ym-bg-input: #0c0d0f;
+  --ym-text: #f2f3f5;
+  --ym-text-muted: #b5bac1;
+  --ym-text-faint: #949ba4;
+  --ym-border: #1e1f22;
+  --ym-accent: #5865f2;
+  --ym-accent-hover: #4752c4;
+  --ym-on-accent: #fff;
+  --ym-accent-soft: #5865f233;
+  --ym-danger: #f23f43;
+  --ym-warning: #faa61a;
+  --ym-success: #23a559;
+  --ym-brand: #5865f2;
+  --ym-brand-2: #7983f5;
+  --ym-brand-3: #a4aafa;
+  --ym-brand-soft: #5865f233;
+  --ym-brand-hover: #5865f21a;
+  --ym-radius: 8px;
+  --ym-shadow: 0 8px 24px #0009;
+  --row-radius: 5px;
+  --t-micro: 100ms;
+  --t-fade-micro: 100ms;
+  --t-panel: 140ms;
+  --t-fade-panel: 140ms;
+  --t-sheet: 180ms;
+  --t-fade-sheet: 180ms;
+  --dur-1: 100ms;
+  --dur-2: 140ms;
+  --dur-3: 180ms;
+  --press-ms: 60ms;
+  --ease-spring: ease-out;
+  --sm-spring: ease-out;
+  --hover-bg: var(--ym-bg-hover);
+  --press-bg: var(--ym-bg-active);
+  --mention-text: #c9cdfb;
+  --mention-bg: #5865f233;
+  --mention-bg-hover: #5865f24d;
+  --mention-me-bg: #5865f233;
+  --mention-bar: #5865f2;
+  --font: "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  scrollbar-color: #1a1b1e #000;
+  accent-color: #5865f2;
+}
+
+:root[data-yapmod-theme="discord-black"] :where(body, body *) {
+  font-family: var(--font) !important;
+}
+
+/* Discord's channel list uses a compact row with a clear selected state. */
+:root[data-yapmod-theme="discord-black"] .channel-row {
+  border-radius: var(--row-radius);
+}
+
+:root[data-yapmod-theme="discord-black"] .channel-row::after {
+  background: transparent;
+}
+
+:root[data-yapmod-theme="discord-black"] .channel-row.active {
+  color: var(--ym-text);
+  background: var(--ym-bg-active);
+  box-shadow: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :root[data-yapmod-theme="discord-black"] .sidebar-scroll {
+    --row-h: 34px;
+  }
+
+  :root[data-yapmod-theme="discord-black"] .channel-row:not(.active):hover,
+  :root[data-yapmod-theme="discord-black"] .icon-btn:not(:disabled):hover {
+    color: var(--ym-text);
+    background: var(--ym-bg-hover);
+  }
+
+  :root[data-yapmod-theme="discord-black"] .channel-row.active:hover {
+    background: #303136;
+  }
+
+  :root[data-yapmod-theme="discord-black"] .channel-row:not(:hover):not(:focus-within) .channel-tools {
+    opacity: 0;
+  }
+}
+
+/* Keep common filled controls readable against Discord blue. */
+:root[data-yapmod-theme="discord-black"] :is(
+  .send-btn:enabled, .mention-all, .threads-count, .mc-act.primary,
+  .vp-big, .swipe-reply.ready, .onb-role-chip.on, .mod-back-pill,
+  .dm-safety-staff, .nb-cat.on, .board-btn.on, .reward-mult, .pull-older.armed,
+  .boost-tier-tag, .cpk-applied, .cs-step-n, .at-count, .inbox-tab-count,
+  .inbox-pill.ment, .qs-ment, .live-badge, .mc-act.danger, .vb.hangup, .vb.on,
+  .dm-call-controls .vb.off, .mini-call-btn.hangup
+) {
+  color: #fff;
+}
+
+:root[data-yapmod-theme="discord-black"] .composer-box {
+  border-radius: var(--ym-radius);
+  box-shadow: inset 0 0 0 1px var(--ym-border);
+}
+
+:root[data-yapmod-theme="discord-black"] .composer-box:focus-within {
+  box-shadow: inset 0 0 0 1px #5865f2;
+}
+
+:root[data-yapmod-theme="discord-black"] :focus-visible {
+  outline: 2px solid #5865f2;
+  outline-offset: 2px;
+}
+
+:root[data-yapmod-theme="discord-black"] ::selection {
+  color: #fff;
+  background: #5865f2;
+}
+
+:root[data-yapmod-theme="discord-black"] .main a[href] {
+  color: #aeb5ff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-yapmod-theme="discord-black"] {
+    --t-micro: 0ms;
+    --t-fade-micro: 0ms;
+    --t-panel: 0ms;
+    --t-fade-panel: 0ms;
+    --t-sheet: 0ms;
+    --t-fade-sheet: 0ms;
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --press-ms: 0ms;
+  }
+}
