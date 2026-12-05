@@ -8,6 +8,12 @@
       "author": "ilyeshdz",
       "description": "Ink-black surfaces, white accents and JetBrains Mono throughout Yapin.",
       "url": "themes/black.theme.css"
+    },
+    {
+      "name": "Discord Black",
+      "author": "ilyeshdz",
+      "description": "Discord's black interface with familiar server, channel and chat styling.",
+      "url": "themes/discord-black.theme.css"
     }
   ]
 }
